@@ -40,12 +40,6 @@ A local Codex CLI helper and proxy for provider routing, usage visibility, fallb
 
 ## Currently building
 
-<p align="center">
-  <a href="https://github.com/fret-ui/fret">
-    <img src="./assets/readme/fret-showcase.webp" width="100%" alt="Fret 3D studio workbench and dark desktop workspace rendered natively in pure Rust">
-  </a>
-</p>
-
 **[Fret](https://github.com/fret-ui/fret)** is a hostless, data-driven retained UI framework in pure Rust for game HUDs, 3D workbenches, and desktop tools. Author UI in `.fret` and record directly into an existing `wgpu::RenderPass`, rasterize via `fret-cpu`, or bridge through its C99 ABI and Bevy integration—with zero scripting VM and zero JIT.
 
 [Website](https://fret-ui.dev) · [WebGPU Playground](https://fret-ui.dev/demos/playground/) · [Repository](https://github.com/fret-ui/fret)
