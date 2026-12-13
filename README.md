@@ -1,15 +1,8 @@
-<p align="center">
-  <img src="./assets/readme/hero.webp" width="100%" alt="Mingzhen Zhuang, a game developer building Rust systems for native UI, graphics, game content, and agent workflows">
-</p>
+# Mingzhen Zhuang
 
-<p align="center">
-  <a href="https://frankorz.com/">Website</a> ·
-  <a href="https://notes.frankorz.com/">Notes</a> ·
-  <a href="https://github.com/Latias94?tab=repositories">Repositories</a> ·
-  Shenzhen, China
-</p>
+[Repositories](https://github.com/Latias94?tab=repositories) · [Blog (Chinese)](https://frankorz.com/) · [Patreon](https://www.patreon.com/cw/Latias94) · Shenzhen, China
 
-I am Mingzhen Zhuang, a game developer with 7+ years of professional experience. Most of my open-source work is written in Rust and sits at the intersection of native UI, graphics and game infrastructure, and AI-assisted engineering.
+I am a game developer with 7+ years of professional experience. Most of my open-source work is written in Rust and sits at the intersection of native UI, graphics and game infrastructure, and developer tools.
 
 I prefer tools that expose their state, keep boundaries explicit, and remain useful before they become polished products.
 
@@ -48,22 +41,29 @@ A local Codex CLI helper and proxy for provider routing, usage visibility, fallb
 ## Currently building
 
 <p align="center">
-  <a href="https://github.com/Latias94/fret">
-    <img src="./assets/readme/fret-showcase.webp" width="100%" alt="Fret todo application and UI gallery running as native Rust interfaces">
+  <a href="https://github.com/fret-ui/fret">
+    <img src="./assets/readme/fret-showcase.webp" width="100%" alt="Fret 3D studio workbench and dark desktop workspace rendered natively in pure Rust">
   </a>
 </p>
 
-**[Fret](https://github.com/Latias94/fret)** is an experimental, GPU-first Rust application UI framework for desktop applications, editor-grade interfaces, and WebGPU/wasm demos. It is the long-term exploration where rendering, layout, interaction, accessibility, and application structure meet.
+**[Fret](https://github.com/fret-ui/fret)** is a hostless, data-driven retained UI framework in pure Rust for game HUDs, 3D workbenches, and desktop tools. Author UI in `.fret` and record directly into an existing `wgpu::RenderPass`, rasterize via `fret-cpu`, or bridge through its C99 ABI and Bevy integration—with zero scripting VM and zero JIT.
+
+[Website](https://fret-ui.dev) · [WebGPU Playground](https://fret-ui.dev/demos/playground/) · [Repository](https://github.com/fret-ui/fret)
 
 ## More projects
 
-### Application infrastructure
+### UI and editor infrastructure
 
+- **[dockspace](https://github.com/Latias94/dockspace)** — renderer-neutral docking layout, constraint solver, gesture, and multiview engine for Rust editor UIs (`gpui 0.3`, `gpui-kit`, `egui`, `ratatui`).
+- **[jellyflow](https://github.com/Latias94/jellyflow)** — renderer-agnostic, synchronous Rust node-graph and spatial-knowledge canvas engine for shader graphs, workflows, and mindmaps on desktop and WebAssembly.
 - **[mdstream](https://github.com/Latias94/mdstream)** — streaming-first Markdown middleware for incremental LLM output in Rust UIs.
-- **[open-gpui](https://github.com/Latias94/open-gpui)** — an independent fork continuing GPUI's evolution as a standalone Rust UI framework and ecosystem. That direction is already visible in a first-party component library, retained docking with multi-viewport windows, form and async resource state, deterministic motion, devtools, and canvas primitives.
 
 ### Game and graphics
 
+- **[nara](https://github.com/Latias94/nara)** — open-source Rust 2D/3D game engine for desktop and WebGPU with stylized PBR and painterly rendering.
+- **[baozi](https://github.com/Latias94/baozi)** — pure-Rust (`#![forbid(unsafe_code)]`) 3D asset preprocessing, procedural modeling, SimReady physics, and diagnostics (Rust / Python / WebAssembly).
+- **[dopesheet](https://github.com/Latias94/dopesheet)** — pure-Rust `#![no_std]` headless nonlinear timeline sequencer, dope sheet, and F-Curve curve-editor engine.
+- **[tex-packer](https://github.com/Latias94/tex-packer)** — deterministic, GPU-aware texture atlas compiler, `#![no_std]` 2D packing kernel, dynamic runtime GPU atlas allocator, CLI, and desktop Inspector.
 - **[boxdd](https://github.com/Latias94/boxdd)** — safe Box2D v3 bindings with Bevy integration and browser examples.
 - **[boxddd](https://github.com/Latias94/boxddd)** — experimental, engine-agnostic Rust bindings for Box3D and the 3D sibling of `boxdd`.
 - **[asset-importer](https://github.com/Latias94/asset-importer)** — high-level Assimp bindings for practical 3D asset import and export.
@@ -83,7 +83,6 @@ AI is part of my development workflow for exploration, tests, documentation, and
 
 My game-development background shapes the problems I choose: editor workflows, rendering, runtime behavior, content pipelines, debugging, and the tools that connect them.
 
-<p align="center">
-  <a href="https://frankorz.com/">frankorz.com</a> ·
-  <a href="https://notes.frankorz.com/">public notes</a>
-</p>
+## Support
+
+All sponsorships are voluntary and greatly appreciated. If my open-source work is useful to you, you can support ongoing development on [Patreon](https://www.patreon.com/cw/Latias94).

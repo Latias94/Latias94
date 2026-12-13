@@ -1,23 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
-  <title id="title">Fret application UI showcase</title>
-  <desc id="desc">A native todo application and a component gallery built with the experimental Fret Rust UI framework.</desc>
+  <title id="title">Fret retained UI showcase</title>
+  <desc id="desc">A 3D studio workbench and a dark desktop workspace rendered natively with the pure-Rust Fret retained UI framework.</desc>
 
   <defs>
-    <clipPath id="todo-clip"><rect x="54" y="116" width="300" height="454" rx="8"/></clipPath>
-    <clipPath id="gallery-clip"><rect x="390" y="116" width="756" height="454" rx="8"/></clipPath>
+    <clipPath id="studio-clip"><rect x="44" y="148" width="499" height="416" rx="8"/></clipPath>
+    <clipPath id="app-clip"><rect x="567" y="148" width="589" height="416" rx="8"/></clipPath>
   </defs>
 
   <rect width="1200" height="620" rx="12" fill="#111416"/>
-  <text x="54" y="42" font-family="Cascadia Mono, Consolas, monospace" font-size="16" font-weight="600" fill="#36B5A6">FRET / CURRENT DIRECTION</text>
-  <text x="54" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="750" fill="#F4F1EA">GPU-first application UI in Rust</text>
 
-  <image href="../artifacts/fret-todo.webp" x="54" y="116" width="300" height="454" preserveAspectRatio="xMidYMid meet" clip-path="url(#todo-clip)"/>
-  <rect x="54" y="116" width="300" height="454" rx="8" fill="none" stroke="#485156"/>
-  <rect x="70" y="132" width="104" height="29" rx="4" fill="#111416" fill-opacity="0.9"/>
-  <text x="83" y="153" font-family="Cascadia Mono, Consolas, monospace" font-size="14" font-weight="600" fill="#F4F1EA">TODO APP</text>
+  <image href="../artifacts/fret-icon.svg" x="44" y="34" width="56" height="56"/>
+  <text x="118" y="54" font-family="Cascadia Mono, Consolas, monospace" font-size="15" font-weight="600" fill="#36B5A6">FRET / HOSTLESS RETAINED UI</text>
+  <text x="118" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="750" fill="#F4F1EA">Pure-Rust UI for game HUDs, 3D workbenches &amp; desktop tools</text>
 
-  <image href="../artifacts/fret-table.webp" x="390" y="116" width="756" height="454" preserveAspectRatio="xMidYMid slice" clip-path="url(#gallery-clip)"/>
-  <rect x="390" y="116" width="756" height="454" rx="8" fill="none" stroke="#485156"/>
-  <rect x="406" y="132" width="118" height="29" rx="4" fill="#111416" fill-opacity="0.9"/>
-  <text x="419" y="153" font-family="Cascadia Mono, Consolas, monospace" font-size="14" font-weight="600" fill="#F4F1EA">UI GALLERY</text>
+  <text x="44" y="136" font-family="Cascadia Mono, Consolas, monospace" font-size="13" fill="#8F999E">3D WORKBENCH</text>
+  <image href="../artifacts/fret-studio-dark.webp" x="44" y="148" width="499" height="416" preserveAspectRatio="xMidYMid slice" clip-path="url(#studio-clip)"/>
+  <rect x="44" y="148" width="499" height="416" rx="8" fill="none" stroke="#3C4449"/>
+
+  <text x="567" y="136" font-family="Cascadia Mono, Consolas, monospace" font-size="13" fill="#8F999E">DESKTOP WORKSPACE</text>
+  <image href="../artifacts/fret-app-dark.webp" x="567" y="148" width="589" height="416" preserveAspectRatio="xMidYMid slice" clip-path="url(#app-clip)"/>
+  <rect x="567" y="148" width="589" height="416" rx="8" fill="none" stroke="#3C4449"/>
+
+  <text x="44" y="596" font-family="Cascadia Mono, Consolas, monospace" font-size="14" fill="#8F999E">WGPU · FRET-CPU · C99 FFI · BEVY · ZERO SCRIPTING VM &amp; ZERO JIT</text>
+  <circle cx="1148" cy="591" r="6" fill="#E06C36"/>
 </svg>

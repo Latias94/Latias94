@@ -8,7 +8,7 @@ The rendered assets in the parent directory use real outputs from the projects f
 - `dear-imgui-node-editor.webp`: `dear-imgui-rs/screenshots/node-editor-showcase.png`
 - `dear-imgui-implot3d.webp`: `dear-imgui-rs/screenshots/implot3d-basic.png`
 - `merman-*.webp`: `merman/docs/assets/showcase/`
-- `fret-*.webp`: `fret/screenshots/`
+- `fret-studio-dark.webp`, `fret-app-dark.webp`, `fret-icon.svg`: `fret-ui/fret` (`kits/fret-test/tests/goldens/` and `assets/fret-icon.svg`)
 
 The optimized copies live under `../artifacts/`. The SVG files in this directory are editable composition sources; the profile embeds WebP renders so GitHub does not need to resolve nested SVG image references.
 
