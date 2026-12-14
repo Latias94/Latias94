@@ -32,12 +32,6 @@ A Rust bindings ecosystem for Dear ImGui with docking, WGPU, OpenGL, and Vulkan 
 
 [Repository](https://github.com/Latias94/dear-imgui-rs) · [Crates.io](https://crates.io/crates/dear-imgui-rs) · [Documentation](https://docs.rs/dear-imgui-rs)
 
-### [codex-helper](https://github.com/Latias94/codex-helper)
-
-A local Codex CLI helper and proxy for provider routing, usage visibility, fallbacks, request inspection, and session recovery. Its terminal interface keeps routing decisions and token usage observable instead of hiding them behind configuration.
-
-[Repository](https://github.com/Latias94/codex-helper) · [Install and usage](https://github.com/Latias94/codex-helper#readme)
-
 ## Currently building
 
 **[Fret](https://github.com/fret-ui/fret)** is a hostless, data-driven retained UI framework in pure Rust for game HUDs, 3D workbenches, and desktop tools. Author UI in `.fret` and record directly into an existing `wgpu::RenderPass`, rasterize via `fret-cpu`, or bridge through its C99 ABI and Bevy integration—with zero scripting VM and zero JIT.
