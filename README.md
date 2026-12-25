@@ -1,75 +1,69 @@
 # Mingzhen Zhuang
 
-[Repositories](https://github.com/Latias94?tab=repositories) · [Blog (Chinese)](https://frankorz.com/) · [Patreon](https://www.patreon.com/cw/Latias94) · Shenzhen, China
+[Repositories](https://github.com/Latias94?tab=repositories) · [Crates.io](https://crates.io/users/Latias94) · [Blog (Chinese)](https://frankorz.com/) · [Patreon](https://www.patreon.com/cw/Latias94) · Shenzhen, China
 
-I am a game developer with 7+ years of professional experience. Most of my open-source work is written in Rust and sits at the intersection of native UI, graphics and game infrastructure, and developer tools.
+I am a game developer with 7+ years of professional experience. Most of my open-source work is written in Rust and sits at the intersection of native UI, graphics, deterministic simulation, game infrastructure, and developer tools.
 
-I prefer tools that expose their state, keep boundaries explicit, and remain useful before they become polished products.
+I prefer libraries that stay headless and renderer-agnostic, keep boundaries explicit, and remain useful before they become polished products.
 
-## Start with merman
+## Start here
 
-<p align="center">
-  <a href="https://frankorz.com/merman/">
-    <img src="./assets/readme/merman-showcase.webp" width="100%" alt="Architecture, mindmap, and Sankey diagrams rendered by merman">
-  </a>
-</p>
+- **[merman](https://github.com/Latias94/merman)** — Parity-focused, browser-independent Mermaid in Rust across 35 diagram families (parsing, layout, SVG/raster/PDF/terminal output, diagnostics, LSP, WebAssembly, npm, PyPI, Flutter, and Typst).
+  [Playground](https://frankorz.com/merman/) · [Crates.io](https://crates.io/crates/merman) · [Docs](https://docs.rs/merman)
 
-**[merman](https://github.com/Latias94/merman)** is a parity-focused, browser-independent implementation of Mermaid in Rust. It covers parsing, layout, SVG and raster rendering, terminal output, diagnostics, editor tooling, and web integrations.
+- **[dear-imgui-rs](https://github.com/Latias94/dear-imgui-rs)** — Rust bindings ecosystem for Dear ImGui with docking, WGPU / Vulkan / OpenGL / SDL3 / Bevy backends, and editor extensions (ImPlot, ImPlot3D, ImGuizmo, ImNodes, node editor, code editor, file browser, test engine, and reflection UI).
+  [Crates.io](https://crates.io/crates/dear-imgui-rs) · [Docs](https://docs.rs/dear-imgui-rs)
 
-[Playground](https://frankorz.com/merman/) · [Repository](https://github.com/Latias94/merman) · [Crates.io](https://crates.io/crates/merman) · [Documentation](https://docs.rs/merman)
+- **[Fret](https://github.com/fret-ui/fret)** — Hostless, data-driven retained UI framework in pure Rust for game HUDs, 3D workbenches, and desktop tools. Author UI in `.fret` and record directly into an existing `wgpu::RenderPass`, rasterize via `fret-cpu`, or bridge through C99 / Bevy—with zero scripting VM and zero JIT.
+  [Website](https://fret-ui.dev) · [WebGPU Playground](https://fret-ui.dev/demos/playground/)
 
-## Featured projects
+- **[Nara](https://github.com/Latias94/nara)** — Open-source Rust 2D/3D game engine (`bevy_ecs` + WGPU) for desktop and WebGPU with stylized PBR and painterly rendering, deterministic RON scenes, and a lightweight editor. Also serves as the proving ground connecting `fret`, `dockspace`, `dopesheet`, `tex-packer`, and `baozi`.
+  [Gallery](https://frankorz.com/nara/)
 
-### [dear-imgui-rs](https://github.com/Latias94/dear-imgui-rs)
+## Ecosystem
 
-<p align="center">
-  <a href="https://github.com/Latias94/dear-imgui-rs">
-    <img src="./assets/readme/dear-imgui-showcase.webp" width="100%" alt="A Dear ImGui game-engine docking editor with smaller node-editor and ImPlot3D examples, running through dear-imgui-rs">
-  </a>
-</p>
+### Simulation, physics, and animation
 
-A Rust bindings ecosystem for Dear ImGui with docking, WGPU, OpenGL, and Vulkan backends, plus editor-oriented extensions including ImPlot, ImGuizmo, ImNodes, node editors, file browsers, and reflection-based UI.
-
-[Repository](https://github.com/Latias94/dear-imgui-rs) · [Crates.io](https://crates.io/crates/dear-imgui-rs) · [Documentation](https://docs.rs/dear-imgui-rs)
-
-## Currently building
-
-**[Fret](https://github.com/fret-ui/fret)** is a hostless, data-driven retained UI framework in pure Rust for game HUDs, 3D workbenches, and desktop tools. Author UI in `.fret` and record directly into an existing `wgpu::RenderPass`, rasterize via `fret-cpu`, or bridge through its C99 ABI and Bevy integration—with zero scripting VM and zero JIT.
-
-[Website](https://fret-ui.dev) · [WebGPU Playground](https://fret-ui.dev/demos/playground/) · [Repository](https://github.com/fret-ui/fret)
-
-## More projects
+| Project | What it does | Links |
+| --- | --- | --- |
+| **[baryx](https://github.com/Latias94/baryx)** (+ **[verim](https://crates.io/crates/verim)**) | Deterministic pure-Rust 2D/3D rigid-body & soft-body physics (`no_std`, wide SIMD, CoW rollback, character/vehicle/ragdoll/VHACD). Ships standalone zero-dep bit-exact math & SIMD crate **`verim`**. | [Playground](https://frankorz.com/baryx/showcase/playground/) · [Docs](https://frankorz.com/baryx/) · [Crates.io](https://crates.io/crates/baryx) |
+| **[prepose](https://github.com/Latias94/prepose)** | Deterministic `no_std`, `#![forbid(unsafe_code)]` skeletal animation frontend: offline compression (`prepose-cook`), `AoSoA<8>` SIMD blending, root motion, WGSL compute, and fast-path FK. | [Sandbox](https://frankorz.com/prepose/sandbox/) · [Docs](https://frankorz.com/prepose/) · [Crates.io](https://crates.io/crates/prepose) |
+| **[afterpose](https://github.com/Latias94/afterpose)** | Deterministic `no_std` skeletal pose post-processing: inertialization, IK (Two-Bone/Aim/FABRIK/CCD), foot-planting, spring bone, humanoid retargeting, and motion matching. | [Docs & Sandbox](https://frankorz.com/afterpose/) · [Crates.io](https://crates.io/crates/afterpose) |
+| **[dopesheet](https://github.com/Latias94/dopesheet)** | Pure-Rust `no_std` zero-allocation headless nonlinear timeline sequencer, dope sheet, and F-Curve engine (`egui`, `dear-imgui`, C99 FFI, WASM). | [Docs](https://docs.rs/dopesheet) · [Crates.io](https://crates.io/crates/dopesheet) |
+| **[spine2d](https://github.com/Latias94/spine2d)** | Unofficial pure-Rust (`#![forbid(unsafe_code)]`) Spine 4.3 skeletal runtime for `wgpu`, Bevy, and WebGPU/WebGL2. | [Web Demo](https://frankorz.com/spine2d/) · [Crates.io](https://crates.io/crates/spine2d) |
+| **[boxdd](https://github.com/Latias94/boxdd)** / **[boxddd](https://github.com/Latias94/boxddd)** | Safe Rust bindings and Bevy integrations for Box2D v3 (2D) and Box3D (3D). | [boxdd](https://frankorz.com/boxdd/) · [boxddd](https://frankorz.com/boxddd/) |
 
 ### UI and editor infrastructure
 
-- **[dockspace](https://github.com/Latias94/dockspace)** — renderer-neutral docking layout, constraint solver, gesture, and multiview engine for Rust editor UIs (`gpui 0.3`, `gpui-kit`, `egui`, `ratatui`).
-- **[jellyflow](https://github.com/Latias94/jellyflow)** — renderer-agnostic, synchronous Rust node-graph and spatial-knowledge canvas engine for shader graphs, workflows, and mindmaps on desktop and WebAssembly.
-- **[mdstream](https://github.com/Latias94/mdstream)** — streaming-first Markdown middleware for incremental LLM output in Rust UIs.
+| Project | What it does | Links |
+| --- | --- | --- |
+| **[dockspace](https://github.com/Latias94/dockspace)** | Renderer-neutral docking layout, constraint solver, gesture, and multiview engine (`gpui 0.3`, `gpui-kit`, `egui`, `ratatui`). | [Docs](https://frankorz.com/dockspace/) · [Crates.io](https://crates.io/crates/dockspace) |
+| **[jellyflow](https://github.com/Latias94/jellyflow)** | Renderer-agnostic spatial graph canvas, visual research workspace, mindmap, matrix, timeline, and node-graph engine (`gpui 0.3`, `gpui-kit`, `egui`, WASM). | [WASM Demo](https://frankorz.com/jellyflow/demo/#research) · [Docs](https://frankorz.com/jellyflow/) · [Crates.io](https://crates.io/crates/jellyflow) |
+| **[gridloom](https://github.com/Latias94/gridloom)** | Pure-Rust `no_std`, `#![forbid(unsafe_code)]` headless Data Grid and TreeGrid engine (sub-pixel axes, 3-pane pinning, 2D selection, transactional editing). | [Docs](https://docs.rs/gridloom) · [Crates.io](https://crates.io/crates/gridloom) |
+| **[mdstream](https://github.com/Latias94/mdstream)** | Local-first, container-aware streaming Markdown engine with stable node identity and exact CommonMark/GFM convergence for LLM UIs. | [Docs](https://docs.rs/mdstream) · [Crates.io](https://crates.io/crates/mdstream) |
 
-### Game and graphics
+### 3D assets and graphics tooling
 
-- **[nara](https://github.com/Latias94/nara)** — open-source Rust 2D/3D game engine for desktop and WebGPU with stylized PBR and painterly rendering.
-- **[baozi](https://github.com/Latias94/baozi)** — pure-Rust (`#![forbid(unsafe_code)]`) 3D asset preprocessing, procedural modeling, SimReady physics, and diagnostics (Rust / Python / WebAssembly).
-- **[dopesheet](https://github.com/Latias94/dopesheet)** — pure-Rust `#![no_std]` headless nonlinear timeline sequencer, dope sheet, and F-Curve curve-editor engine.
-- **[tex-packer](https://github.com/Latias94/tex-packer)** — deterministic, GPU-aware texture atlas compiler, `#![no_std]` 2D packing kernel, dynamic runtime GPU atlas allocator, CLI, and desktop Inspector.
-- **[boxdd](https://github.com/Latias94/boxdd)** — safe Box2D v3 bindings with Bevy integration and browser examples.
-- **[boxddd](https://github.com/Latias94/boxddd)** — experimental, engine-agnostic Rust bindings for Box3D and the 3D sibling of `boxdd`.
-- **[asset-importer](https://github.com/Latias94/asset-importer)** — high-level Assimp bindings for practical 3D asset import and export.
-- **[unity-asset](https://github.com/Latias94/unity-asset)** — parsers and extraction tools for Unity YAML and binary asset formats.
-- **[spine2d](https://github.com/Latias94/spine2d)** — an experimental pure-Rust Spine 4.3 runtime for native, web, and Bevy.
-- **[renderdog](https://github.com/Latias94/renderdog)** — RenderDoc capture, automation, and MCP tooling for graphics debugging.
+| Project | What it does | Links |
+| --- | --- | --- |
+| **[baozi](https://github.com/Latias94/baozi)** | Pure-Rust (`#![forbid(unsafe_code)]`) 3D asset preprocessing, procedural `.bzi` modeling, SimReady physics, and diagnostics across glTF/USD/FBX/COLLADA/3MF/URDF/MuJoCo (Rust / Python / WASM). | [Website](https://frankorz.com/baozi/) · [Crates.io](https://crates.io/crates/baozi) |
+| **[tex-packer](https://github.com/Latias94/tex-packer)** | Deterministic GPU-aware PBR texture atlas compiler, `no_std` 2D layout kernel, dynamic runtime GPU atlas, CLI, and desktop Inspector. | [Docs](https://docs.rs/tex-packer-core) · [Crates.io](https://crates.io/crates/tex-packer-core) |
+| **[unity-asset](https://github.com/Latias94/unity-asset)** | Rust SDK, CLI, local search daemon, and Unity Editor UPM client for inspecting, decoding, and losslessly editing Unity YAML and binary assets. | [Docs](https://docs.rs/unity-asset) · [Crates.io](https://crates.io/crates/unity-asset) |
+| **[asset-importer](https://github.com/Latias94/asset-importer)** | Safe high-level Rust bindings for Assimp v6 (3D asset import/export). | [Docs](https://docs.rs/asset-importer) · [Crates.io](https://crates.io/crates/asset-importer) |
+| **[renderdog](https://github.com/Latias94/renderdog)** | RenderDoc in-app API wrapper, automation helpers, and MCP server for graphics debugging. | [Docs](https://docs.rs/renderdog) · [Crates.io](https://crates.io/crates/renderdog) |
 
-### Agent and developer tools
+### AI and developer tools
 
-- **[dev-skills](https://github.com/Latias94/dev-skills)** — reusable Codex skills and engineering workflows for large codebases.
-- **[jsonrepair](https://github.com/Latias94/jsonrepair)** — a low-dependency Rust library and CLI for repairing malformed JSON.
-- **[siumai](https://github.com/YumchaLabs/siumai)** — a type-safe, unified Rust API for multiple LLM providers.
+| Project | What it does | Links |
+| --- | --- | --- |
+| **[siumai](https://github.com/YumchaLabs/siumai)** | Provider-faithful AI SDK and agent runtime for Rust across 8 portable model-family contracts, with MCP client sessions and server gateway codecs. | [Docs](https://docs.rs/siumai) · [Crates.io](https://crates.io/crates/siumai) |
+| **[jsonrepair](https://github.com/Latias94/jsonrepair)** | Fast, low-dependency Rust library, CLI, and Python/C bindings for repairing malformed JSON (streaming & writer APIs). | [Docs](https://docs.rs/jsonrepair) · [Crates.io](https://crates.io/crates/jsonrepair) |
 
 ## How I work
 
 AI is part of my development workflow for exploration, tests, documentation, and repetitive implementation. Architecture, priorities, tradeoffs, maintainability, and product taste still require human judgment.
 
-My game-development background shapes the problems I choose: editor workflows, rendering, runtime behavior, content pipelines, debugging, and the tools that connect them.
+My game-development background shapes the problems I choose: editor workflows, rendering, deterministic runtimes, content pipelines, debugging, and the tools that connect them.
 
 ## Support
 
