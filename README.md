@@ -1,6 +1,6 @@
 # Mingzhen Zhuang
 
-[Repositories](https://github.com/Latias94?tab=repositories) · [Crates.io](https://crates.io/users/Latias94) · [Blog (Chinese)](https://frankorz.com/) · [Patreon](https://www.patreon.com/cw/Latias94) · Shenzhen, China
+[Repositories](https://github.com/Latias94?tab=repositories) · [Crates.io](https://crates.io/users/Latias94) · [Blog (Chinese)](https://frankorz.com/) · [Patreon](https://www.patreon.com/cw/Latias94) · [Afdian (爱发电)](https://afdian.com/a/Latias94) · Shenzhen, China
 
 I am a game developer with 7+ years of professional experience. Most of my open-source work is written in Rust and sits at the intersection of native UI, graphics, deterministic simulation, game infrastructure, and developer tools.
 
@@ -67,4 +67,4 @@ My game-development background shapes the problems I choose: editor workflows, r
 
 ## Support
 
-All sponsorships are voluntary and greatly appreciated. If my open-source work is useful to you, you can support ongoing development on [Patreon](https://www.patreon.com/cw/Latias94).
+All sponsorships are voluntary and greatly appreciated. If my open-source work is useful to you, you can support ongoing development on [Patreon](https://www.patreon.com/cw/Latias94) or [Afdian (爱发电)](https://afdian.com/a/Latias94).
